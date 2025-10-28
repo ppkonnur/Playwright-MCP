@@ -1,0 +1,12 @@
+{
+  "missingFields": {
+    "price": "not-a-number"
+  },
+  "invalidTypes": {
+    "title": 123,
+    "price": "free",
+    "description": true,
+    "category": 999,
+    "image": 1
+  }
+}

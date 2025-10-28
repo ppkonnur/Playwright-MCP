@@ -1,0 +1,4 @@
+{
+  "missingFields": {},
+  "wrongType": { "username": 12345, "password": true }
+}

@@ -1,0 +1,10 @@
+{
+  "missingCredentials": {
+    "email": "not-an-email"
+  },
+  "invalidEmail": {
+    "username": "tester",
+    "email": "not-an-email",
+    "password": "short"
+  }
+}

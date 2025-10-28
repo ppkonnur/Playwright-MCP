@@ -1,0 +1,16 @@
+{
+  "create": {
+    "title": "Test Product",
+    "price": 9.99,
+    "description": "A product for automated testing",
+    "category": "test",
+    "image": "https://example.com/image.png"
+  },
+  "update": {
+    "title": "Updated Test Product",
+    "price": 19.99,
+    "description": "Updated product for automated testing",
+    "category": "test-updated",
+    "image": "https://example.com/image-updated.png"
+  }
+}

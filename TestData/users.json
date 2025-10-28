@@ -1,0 +1,14 @@
+{
+  "create": {
+    "username": "tester",
+    "email": "tester@example.com",
+    "password": "P@ssw0rd",
+    "name": { "firstname": "Test", "lastname": "User" },
+    "address": { "city": "Testville", "street": "1 Test St", "number": 123, "zipcode": "12345" }
+  },
+  "update": {
+    "username": "tester-updated",
+    "email": "tester-updated@example.com",
+    "name": { "firstname": "Updated", "lastname": "User" }
+  }
+}
